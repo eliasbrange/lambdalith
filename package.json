@@ -60,7 +60,7 @@
 		"@commitlint/cli": "^20.5.0",
 		"@commitlint/config-conventional": "^20.5.0",
 		"@types/aws-lambda": "^8.10.162",
-		"@types/bun": "^1.3.14",
+		"@types/bun": "^1.4.0",
 		"bumpp": "^11.1.0",
 		"bunup": "^0.16.32",
 		"simple-git-hooks": "^2.13.1",
